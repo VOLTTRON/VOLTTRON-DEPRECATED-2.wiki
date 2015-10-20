@@ -3,7 +3,7 @@
 
 ***
 
-This wiki documents the latest release of VOLTTRON™ 2.0. For VOLTTRON 1.2 documentation, please see the [VOLTTRON 1.x Wiki](https://github.com/VOLTTRON/volttron1.2/wiki)
+This wiki documents the previous release of VOLTTRON™ 2.0. For VOLTTRON 1.2 documentation, please see the [VOLTTRON 1.x Wiki](https://github.com/VOLTTRON/volttron1.2/wiki)
 
 For differences between the two versions, please see [VOLTTRON 1.2 to 2.0 migration](1.2-2.0_Migration "wikilink")
 ***
